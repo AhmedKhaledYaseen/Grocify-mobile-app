@@ -4,7 +4,7 @@ import { Text, View, StyleSheet } from "react-native";
 export default function Index() {
   return (
     <View style={styles.container}>
-      <Text>What a fuck</Text>
+      <Text className="text-3xl font-bold text-red-500">What is this?</Text>
     </View>
   );
 }
