@@ -1,5 +1,8 @@
 import { useAuth } from '@clerk/expo'
-import { Redirect, Stack } from 'expo-router'
+import { Redirect, Tabs } from 'expo-router'
+
+import { FloatingTabBar } from '@/components/layout/FloatingTabBar'
+import { GroceryProvider } from '@/contexts/GroceryContext'
 
 export default function HomeLayout() {
   const { isSignedIn, isLoaded } = useAuth()
@@ -12,5 +15,18 @@ export default function HomeLayout() {
     return <Redirect href="/(auth)/sign-in" />
   }
 
-  return <Stack />
+  return (
+    <GroceryProvider>
+      <Tabs
+        screenOptions={{
+          headerShown: false,
+        }}
+        tabBar={(props) => <FloatingTabBar {...props} />}
+      >
+        <Tabs.Screen name="index" options={{ title: 'List' }} />
+        <Tabs.Screen name="planner" options={{ title: 'Planner' }} />
+        <Tabs.Screen name="insights" options={{ title: 'Insights' }} />
+      </Tabs>
+    </GroceryProvider>
+  )
 }

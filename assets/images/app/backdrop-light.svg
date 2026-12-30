@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="440" height="960" viewBox="0 0 440 960" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="App background" clip-path="url(#clip0_0_36)">
+<rect width="440" height="960" fill="#F4FBF5"/>
+<ellipse id="Upper-left green circle" cx="28.5" cy="137" rx="114.5" ry="111" fill="#B9F4CF"/>
+<circle id="Right mint circle" cx="393.5" cy="256.5" r="127.5" fill="#DBF6E6"/>
+</g>
+<defs>
+<clipPath id="clip0_0_36">
+<rect width="440" height="960" fill="white"/>
+</clipPath>
+</defs>
+</svg>
